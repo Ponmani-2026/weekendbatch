@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,UnitPrice,Supplier
+P001,Wireless Mouse,Accessories,650,TechSource
+P002,USB Keyboard,Accessories,850,CompuMart
+P003,27-inch Monitor,Monitors,12500,VisionTech
+P004,Laptop Stand,Accessories,1100,OfficeHub
+P005,Webcam HD,Accessories,2200,TechSource
+P006,External SSD 1TB,Storage,7200,DataWorld
+P007,USB-C Hub,Accessories,1800,CompuMart
+P008,Laser Printer,Printers,9800,PrintPro
+P009,Ink Cartridge,Printer Supplies,1450,PrintPro
+P010,Noise-Cancelling Headphones,Audio,5400,SoundLine
+P011,Bluetooth Speaker,Audio,2600,SoundLine
+P012,Laptop Backpack,Bags,1900,OfficeHub
+P013,HDMI Cable,Cables,450,WireWorks
+P014,Mechanical Keyboard,Accessories,3200,CompuMart
+P015,Gaming Mouse Pad,Accessories,700,GameZone
+P016,Wi-Fi Router,Networking,3400,NetConnect
+P017,Power Bank,Mobile Accessories,2100,VoltStore
+P018,27-inch Monitor Arm,Monitors,2800,VisionTech
+P019,Portable Projector,Presentation,18500,VisionTech
+P020,Ethernet Cable,Cables,300,WireWorks
